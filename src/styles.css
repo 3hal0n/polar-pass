@@ -1,0 +1,28 @@
+:root { font-family: system-ui, sans-serif; color: #1d2433; background: #f6f3ec; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { margin: 0; font-size: 2rem; color: #9a3412; }
+h2 { margin-top: 0; font-size: 1.2rem; }
+.muted { color: #6b6f7a; }
+.card { background: #fff; border-radius: 14px; padding: 18px; margin-top: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.btn { background: #9a3412; color: #fff; border: 0; border-radius: 10px; padding: 10px 16px; font-size: 1rem; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn.ghost { background: transparent; color: #9a3412; border: 1px solid #9a3412; }
+.link { background: none; border: 0; color: #9a3412; text-decoration: underline; cursor: pointer; padding: 0; font: inherit; }
+.error { color: #b91c1c; }
+.row { margin: 12px 0; }
+.rowlabel { font-size: .85rem; color: #6b6f7a; }
+.stalls { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 6px; }
+.stall { border-radius: 10px; border: 2px solid #d6d3cc; background: #fbfaf7; padding: 10px 4px; font-weight: 600; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.stall small { font-weight: 400; font-size: .7rem; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stall.free:hover { border-color: #9a3412; }
+.stall.picked { border-color: #9a3412; background: #ffedd5; }
+.stall.taken { background: #e7e5e4; color: #78716c; cursor: not-allowed; }
+.stall.mine { background: #dcfce7; border-color: #16a34a; }
+.stall:disabled { cursor: not-allowed; }
+.bookform { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 12px; }
+.bookform label { flex: 1; display: flex; flex-direction: column; gap: 4px; font-size: .9rem; }
+.bookform input { padding: 10px; border-radius: 8px; border: 1px solid #d6d3cc; font-size: 1rem; }
+pre { background: #1d2433; color: #e5e7eb; padding: 12px; border-radius: 10px; overflow: auto; font-size: .8rem; }
+summary { cursor: pointer; font-weight: 600; }
