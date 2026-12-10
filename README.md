@@ -36,8 +36,8 @@ The server runs at `https://localhost:8090`. Open `https://localhost:8090` once 
 ### 3. Configure and run the app
 
 ```bash
-git clone https://github.com/3hal0n/pola-pass.git
-cd pola-pass
+git clone https://github.com/3hal0n/polar-pass.git
+cd polar-pass
 cp .env.example .env      # then paste your Client ID into .env
 npm install
 npm run dev
